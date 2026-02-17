@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "math-tcg"
+version = "0.1.0"
+description = "A math-based Trading Card Game engine"
+readme = "README.md"
+authors = [{ name = "Author", email = "author@example.com" }]
+requires-python = ">=3.10"
+dependencies = [
+    "pytest",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "flake8",
+    "mypy"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
