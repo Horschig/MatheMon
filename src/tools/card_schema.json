@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mathemon.local/schemas/card.schema.json",
+  "title": "Math TCG Card",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name_de",
+    "set_id",
+    "element",
+    "card_type",
+    "rarity",
+    "numbers_cap",
+    "effect",
+    "rules_text_de",
+    "art_prompt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_:\\-]+$"
+    },
+    "name_de": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "set_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_:\\-]+$"
+    },
+    "element": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 32
+    },
+    "card_type": {
+      "type": "string",
+      "enum": ["Beast", "Spell", "Item"]
+    },
+    "beast_hp": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 999
+    },
+    "rarity": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 32
+    },
+    "numbers_cap": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 999
+    },
+    "effect": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "params"],
+        "properties": {
+          "type": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "params": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    },
+    "rules_text_de": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "art_prompt": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"card_type": {"const": "Beast"}},
+        "required": ["card_type"]
+      },
+      "then": {
+        "required": ["beast_hp"]
+      },
+      "else": {
+        "not": {
+          "required": ["beast_hp"]
+        }
+      }
+    }
+  ]
+}

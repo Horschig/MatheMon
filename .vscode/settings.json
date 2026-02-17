@@ -1,0 +1,78 @@
+{
+  "godot_tools.editor_path": "D:\\Godot\\C#\\Godot_v4.3-stable_mono_win64.exe",
+  "godot_tools.gdscript_lsp_server_port": 6005,
+  "files.exclude": {
+    "**/.godot": true
+  },
+  "search.exclude": {
+    "**/.godot": true
+  },
+  "files.associations": {
+    "*.gd": "gdscript",
+    "*.tscn": "godot-scene",
+    "*.tres": "godot-resource"
+  },
+  "[gdscript]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": false,
+    "editor.detectIndentation": false
+  },
+  "editor.formatOnSave": false,
+  "gdscript.lsp.enabled": true,
+  "github.copilot.chat.mcp.servers": {
+    "godot-mcp": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\intel\\Documents\\git\\Godot-MCP\\server\\dist\\index.js"
+      ],
+      "env": {
+        "MCP_TRANSPORT": "stdio"
+      }
+    },
+    "obsidian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-obsidian",
+        "C:\\Users\\intel\\Documents\\Obsidian\\First one"
+      ]
+    }
+  },
+  "chat.mcp.serverSampling": {
+    "BRUTALSportsManager/.vscode/mcp.json: godot-mcp": {
+      "allowedModels": [
+        "copilot/gpt-4.1",
+        "copilot/auto",
+        "copilot/claude-sonnet-4",
+        "copilot/claude-sonnet-4.5",
+        "copilot/gemini-2.0-flash-001",
+        "copilot/gemini-2.5-pro",
+        "copilot/gpt-4o",
+        "copilot/gpt-5",
+        "copilot/gpt-5-mini",
+        "copilot/gpt-5-codex"
+      ]
+    },
+    "BRUTALSportsManager/.vscode/mcp.json: obsidian": {
+      "allowedModels": [
+        "copilot/gpt-4.1",
+        "copilot/auto",
+        "copilot/claude-sonnet-4",
+        "copilot/claude-sonnet-4.5",
+        "copilot/gemini-2.0-flash-001",
+        "copilot/gemini-2.5-pro",
+        "copilot/gpt-4o",
+        "copilot/gpt-5",
+        "copilot/gpt-5-mini",
+        "copilot/gpt-5-codex"
+      ]
+    }
+  },
+  "godotTools.editorPath.godot4": "d:\\Godot\\Godot_v4.3-stable_win64.exe",
+  "chat.tools.terminal.autoApprove": {
+    "/^python tools/skill-creator/scripts/package_skill\\.py skills/brutal-ai-editor$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  }
+}

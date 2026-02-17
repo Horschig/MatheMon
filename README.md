@@ -1,18 +1,36 @@
-# Math TCG
+# Math-TCG (Arbeitsname)
 
-A math-based Trading Card Game where players use mathematical operations and number cards to battle.
+Ein kinderfreundliches Sammelkartenspiel zum spielerischen Lernen von Addition und Subtraktion.
 
-## Project Structure
+## Projektübersicht
 
-- `rules/`: Game rules and mechanics documentation.
-- `data/`: JSON data for cards and templates.
-- `src/`: Source code for the game engine and tools.
-- `assets/`: Game assets including 3D models.
-- `exports/`: Build artifacts and exported game data.
+Math-TCG kombiniert klassische TCG-Mechaniken (Monster beschwören, Zauber wirken) mit mathematischen Grundlagen. Das Spiel skaliert über den Zahlenraum (6, 12, 24), sodass es mit den Fähigkeiten des Kindes wächst.
 
-## Getting Started
+**Zielgruppe:** Kinder ab ca. 6 Jahren  
+**Lernziel:** Festigung des Zahlenraums bis 24, schnelles Addieren (Würfelaugen) und Subtrahieren (Schadensberechnung).
 
-To get started with development:
+## Dokumentation
 
-1. Install dependencies: `pip install .`
-2. Run tests: `make test`
+Die detaillierte Projektdokumentation findest du im `docs/` Ordner:
+
+*   **[Projekt Brief](docs/PROJECT_BRIEF.md)**: Ziele, Designphilosophie und Konzept.
+*   **[Regelwerk](docs/RULES.md)**: Spielablauf, Kampfmechanik und Kind-Modus.
+*   **[Sets & Skalierung](docs/SETS.md)**: Wie der Zahlenraum von CORE bis EXP2 wächst.
+*   **[Datenmodell](docs/CARD_MODEL.md)**: Struktur der Kartendaten (JSON) und Beispiele.
+*   **[Art Pipeline](docs/ART_PIPELINE.md)**: Generierung von Assets via ComfyUI.
+*   **[3D-Druck](docs/3D_PRINTING.md)**: Konzepte für physische Spielhilfen (Tracker, Dials).
+*   **[Entscheidungslog](docs/DECISIONS.md)**: Historie der Designentscheidungen.
+
+## Next Steps Checkliste
+
+- [ ] **Validierung**: Pydantic-Schema für `CARD_MODEL` erstellen.
+- [ ] **Content**: Erste Liste von je 10 Karten für CORE-Set definieren.
+- [ ] **Engine**: Einfache Python-Simulation für Wahrscheinlichkeiten (1d6 vs 1d6) implementieren.
+- [ ] **Art**: Erste Templates für Rot/Blau/Grau in ComfyUI testen.
+- [ ] **Print**: Prototyp für Summoner-HP-Drehscheibe (0-6) erstellen.
+- [ ] **Playtest**: Papier-Prototyp mit Würfeln testen.
+
+## Offene Fragen
+
+- Soll es ein "Deckbau"-Limit geben oder feste Decks?
+- Wie werden Token (z.B. +1 Würfel) physikalisch dargestellt?

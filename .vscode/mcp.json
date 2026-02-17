@@ -1,0 +1,31 @@
+{
+  "servers": {    
+    "obsidian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-obsidian",
+        "C:\\Users\\intel\\Documents\\Obsidian\\First one"
+      ]
+    },
+    "comfyui": {
+      "command": "C:/Users/intel/Documents/git/MatheMon/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/intel/Documents/git/MatheMon/comfyui-mcp-server/server.py",
+        "--stdio"
+      ],
+      "env": {
+        "PYTHONPATH": "C:/Users/intel/Documents/git/MatheMon/comfyui-mcp-server"
+      },
+      "cwd": "C:/Users/intel/Documents/git/MatheMon/comfyui-mcp-server"
+    },
+    "blender": {
+      "command": "c:/Users/intel/Documents/git/MatheMon/.venv/Scripts/python.exe",
+      "args": ["c:/Users/intel/Documents/git/MatheMon/blender-mcp-server/server.py"]
+    },
+    "gimp": {
+      "command": "c:/Users/intel/Documents/git/MatheMon/.venv/Scripts/python.exe",
+      "args": ["c:/Users/intel/Documents/git/MatheMon/gimp-mcp-server/server.py"]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+# Editor
+.vscode/.ropeproject/
+# OS
+.DS_Store
+Thumbs.db
